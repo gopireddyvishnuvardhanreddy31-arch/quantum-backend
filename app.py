@@ -19,8 +19,9 @@ DB_PATH = os.path.join(BASE_DIR, "database.db")
 print("Using DB:", DB_PATH)
 
 # ---------------- CORS ----------------
-CORS(app, supports_credentials=True,
-     origins=["http://127.0.0.1:5500"])
+CORS(app,
+     supports_credentials=True,
+     origins=["https://quantum-secure-app-2026.netlify.app"])
 
 # ---------------- INIT DB ----------------
 def init_db():
